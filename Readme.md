@@ -28,7 +28,7 @@ SimulacionEpidemica/
 │   ├── comparacion_sird.gif       # Se genera a partir de los fotogramas
 │   └── *.bin                     # Fotogramas temporales generados con --frames
 ├── Informe/
-│   └── informe_sird.pdf           # Informe tecnico de cuatro paginas
+│   └── informe parcial.pdf           # Informe tecnico de cuatro paginas
 └── Readme.md
 ```
 
