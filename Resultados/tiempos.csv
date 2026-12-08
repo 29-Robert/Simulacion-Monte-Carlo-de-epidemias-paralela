@@ -1,0 +1,5 @@
+hilos,tiempo_secuencial_mediana_ms,tiempo_paralelo_mediana_ms,speedup_vs_secuencial,speedup_strong_scaling,eficiencia_pct,min_paralelo_ms,max_paralelo_ms,repeticiones,resultados_identicos
+1,1243.599,1249.528,0.995,1.000,100.00,1239.427,1322.568,5,SI
+2,1243.599,702.302,1.771,1.779,88.96,679.899,751.956,5,SI
+4,1243.599,426.077,2.919,2.933,73.32,390.521,444.992,5,SI
+8,1243.599,339.057,3.668,3.685,46.07,331.128,348.559,5,SI
